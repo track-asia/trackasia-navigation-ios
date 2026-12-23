@@ -1,6 +1,10 @@
-[![TrackAsia Logo]([https://github.com/track-asia/trackasia-navigation-ios/blob/main/.github/splash-image-ios.png?raw=true](https://github.com/track-asia/trackasia-navigation-ios/blob/main/docs/img/bg_icon.png))](https://track-asia.com)
+[![TrackAsia Logo](https://track-asia.com/assets-v2/images/logo-white.png)](https://track-asia.com)
 
-The Trackasia Navigation SDK for iOS is built on a fork of the [Mapbox Navigation SDK v0.21](https://github.com/track-asia/trackasia-navigation-ios/tree/v0.21.0) which is build on top of the [Mapbox Directions API](https://www.mapbox.com/directions) (v0.23.0) and contains logic needed to get timed navigation instructions.
+# TrackAsia Navigation SDK for iOS
+
+[![GitHub release](https://img.shields.io/github/v/release/track-asia/trackasia-navigation-ios)](https://github.com/track-asia/trackasia-navigation-ios/releases)
+
+The Trackasia Navigation SDK for iOS is built on a fork of the [Mapbox Navigation SDK v0.21](https://github.com/mapbox/mapbox-navigation-ios) which is build on top of the [Mapbox Directions API](https://www.mapbox.com/directions) (v0.23.0) and contains logic needed to get timed navigation instructions.
 
 With this SDK you can implement turn by turn navigation in your own iOS app while hosting your own Map tiles and Directions API.
 
@@ -15,7 +19,7 @@ All issues are covered with this SDK.
 # What have we changed
 
 - Removed EventManager and all its references, this manager collected telemetry data which we don't want to send
-- Transitioned from the [Mapbox SDK](https://github.com/mapbox/mapbox-gl-native-ios) (version 4.3) to [Trackasia Maps SDK](https://github.com/track-asia/trackasia-gl-native) (version 6.0.0)
+- Transitioned from the [Mapbox SDK](https://github.com/mapbox/mapbox-gl-native-ios) (version 4.3) to [Trackasia Maps SDK](https://github.com/track-asia/trackasia-native) (version 6.0.0)
 - Added optional config parameter in NavigationMapView constructor to customize certain properties like route line color
 
 # Migrating from version 3 to version 4
@@ -102,7 +106,9 @@ We do provide a limited example app but its not functional right out of the box.
 
 ## Community
 
-Join the #trackasia-native Slack channel at OSMUS: get an invite at https://slack.openstreetmap.us/
+- **Bug reports & feature requests**: use the [issue tracker](https://github.com/track-asia/trackasia-navigation-ios/issues) of this repository.
+- **Documentation**: [docs.track-asia.com](https://docs.track-asia.com/) · **Website**: [track-asia.com](https://track-asia.com)
+
 Read the [CONTRIBUTING.md](CONTRIBUTING.md) guide in order to get familiar with how we do things around here.
 
 # License
